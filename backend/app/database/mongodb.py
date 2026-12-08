@@ -15,4 +15,6 @@ client = MongoClient(
     serverSelectionTimeoutMS=5000
 )
 
-db = client["CivicMind"]
+DATABASE_NAME = os.getenv("MONGODB_DATABASE", "CivicMind")
+
+db = client[DATABASE_NAME]
