@@ -1,3 +1,6 @@
+from app.database.mongodb import db
+from app.models.user import UserInDB
+from app.services.security import hash_password
 
 def register_and_login(client, email):
     user_data = {
@@ -19,6 +22,33 @@ def register_and_login(client, email):
             "password": "TestPassword123"
         }
     )
+    assert login_response.status_code == 200
+
+    token = login_response.json()["access_token"]
+
+    return {
+        "Authorization": f"Bearer {token}"
+    }
+
+
+def create_admin_and_login(client):
+    admin = UserInDB(
+        full_name="Test Admin",
+        email="admin@example.com",
+        password_hash=hash_password("AdminPassword123"),
+        role="admin"
+    )
+
+    db["users"].insert_one(admin.model_dump())
+
+    login_response = client.post(
+        "/auth/login",
+        json={
+            "email": "admin@example.com",
+            "password": "AdminPassword123"
+        }
+    )
+
     assert login_response.status_code == 200
 
     token = login_response.json()["access_token"]
@@ -247,3 +277,114 @@ def test_other_citizen_cannot_delete_complaint(client):
     )
 
     assert response.status_code == 404
+
+
+def test_admin_can_view_all_citizens_complaints(client):
+    citizen_a = register_and_login(
+        client, "admin_test_a@example.com"
+    )
+    citizen_b = register_and_login(
+        client, "admin_test_b@example.com"
+    )
+
+    client.post(
+        "/complaints",
+        json=sample_complaint(),
+        headers=citizen_a
+    )
+
+    client.post(
+        "/complaints",
+        json=sample_complaint(),
+        headers=citizen_b
+    )
+
+    admin = create_admin_and_login(client)
+
+    response = client.get(
+        "/complaints",
+        headers=admin
+    )
+
+    assert response.status_code == 200
+    assert response.json()["total_complaints"] == 2
+
+
+def test_admin_can_view_any_citizen_complaint(client):
+    citizen = register_and_login(
+        client, "admin_view_test@example.com"
+    )
+
+    create_response = client.post(
+        "/complaints",
+        json=sample_complaint(),
+        headers=citizen
+    )
+
+    complaint_id = create_response.json()["complaint_id"]
+
+    admin = create_admin_and_login(client)
+
+    response = client.get(
+        f"/complaints/{complaint_id}",
+        headers=admin
+    )
+
+    assert response.status_code == 200
+    assert response.json()["_id"] == complaint_id
+
+
+def test_admin_can_update_any_citizen_complaint(client):
+    citizen = register_and_login(
+        client, "admin_update_test@example.com"
+    )
+
+    create_response = client.post(
+        "/complaints",
+        json=sample_complaint(),
+        headers=citizen
+    )
+
+    complaint_id = create_response.json()["complaint_id"]
+
+    admin = create_admin_and_login(client)
+
+    response = client.patch(
+        f"/complaints/{complaint_id}",
+        json={"title": "Admin updated complaint"},
+        headers=admin
+    )
+
+    assert response.status_code == 200
+    assert response.json()["complaint"]["title"] == (
+        "Admin updated complaint"
+    )
+
+
+def test_admin_can_delete_any_citizen_complaint(client):
+    citizen = register_and_login(
+        client, "admin_delete_test@example.com"
+    )
+
+    create_response = client.post(
+        "/complaints",
+        json=sample_complaint(),
+        headers=citizen
+    )
+
+    complaint_id = create_response.json()["complaint_id"]
+
+    admin = create_admin_and_login(client)
+
+    response = client.delete(
+        f"/complaints/{complaint_id}",
+        headers=admin
+    )
+
+    assert response.status_code == 200
+
+    deleted_complaint = db["complaints"].find_one(
+        {"_id": __import__("bson").ObjectId(complaint_id)}
+    )
+
+    assert deleted_complaint["is_deleted"] is True
