@@ -1,0 +1,49 @@
+text,category
+"There is a large pothole on the main road",Pothole / Road Damage
+"The road surface is damaged and full of cracks",Pothole / Road Damage
+"Several potholes are causing traffic problems",Pothole / Road Damage
+"The street has broken asphalt and uneven surfaces",Pothole / Road Damage
+"A deep hole has appeared on the road",Pothole / Road Damage
+"Road damage is making it difficult for vehicles to pass",Pothole / Road Damage
+"The road is completely broken near the market",Pothole / Road Damage
+"There are cracks and holes on the residential street",Pothole / Road Damage
+"Garbage has not been collected for several days",Garbage / Waste Management
+"The dustbin is overflowing with waste",Garbage / Waste Management
+"People are dumping garbage on the roadside",Garbage / Waste Management
+"The public area is filled with plastic waste",Garbage / Waste Management
+"Garbage is scattered across the street",Garbage / Waste Management
+"The municipal waste collection service is not working",Garbage / Waste Management
+"Bad smell is coming from the garbage dump",Garbage / Waste Management
+"Waste is piling up near our apartment",Garbage / Waste Management
+"The streetlight is not working at night",Streetlight
+"The road is completely dark because the lights are broken",Streetlight
+"A street lamp has stopped functioning",Streetlight
+"Several lights in our area are not turning on",Streetlight
+"The streetlight pole is damaged",Streetlight
+"There is no proper lighting on the main road",Streetlight
+"The public park lights are not working",Streetlight
+"The street lamps keep flickering",Streetlight
+"Water is leaking continuously from a pipeline",Water Leakage
+"A water pipe has burst near my house",Water Leakage
+"Clean drinking water is being wasted due to leakage",Water Leakage
+"There is a major leak in the municipal water supply",Water Leakage
+"Water is flowing out of a broken pipe",Water Leakage
+"The overhead water tank pipe is leaking",Water Leakage
+"Water is leaking from the underground pipeline",Water Leakage
+"A damaged water connection is causing water loss",Water Leakage
+"The drainage system is blocked",Drainage / Sewage
+"Sewage water is overflowing onto the road",Drainage / Sewage
+"The sewer line is clogged near our house",Drainage / Sewage
+"Dirty water is accumulating in the street drain",Drainage / Sewage
+"The manhole is overflowing with sewage",Drainage / Sewage
+"Rainwater is not draining due to blocked drains",Drainage / Sewage
+"The drainage pipes are releasing dirty water",Drainage / Sewage
+"There is a foul smell coming from the open drain",Drainage / Sewage
+"There is a stray dog in my neighbourhood",Other
+"The public park needs maintenance",Other
+"A public bench is broken",Other
+"There is an illegal construction in our area",Other
+"Noise pollution is disturbing residents",Other
+"A traffic signal is not functioning properly",Other
+"The public toilet is not being maintained",Other
+"There is an issue with the community hall",Other

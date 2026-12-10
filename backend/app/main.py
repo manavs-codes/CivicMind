@@ -7,7 +7,7 @@ from app.database.mongodb import client
 
 from app.routes.complaint import router as complaints_router
 from app.routes.auth import router as auth_router
-
+from app.ai.routes import router as ai_router
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -37,7 +37,7 @@ app = FastAPI(
 # Register API routers
 app.include_router(complaints_router)
 app.include_router(auth_router)
-
+app.include_router(ai_router)
 
 @app.get("/")
 def home():
