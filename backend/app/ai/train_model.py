@@ -1,4 +1,5 @@
 
+
 from pathlib import Path
 
 import joblib
@@ -8,14 +9,18 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
-from sklearn.metrics import classification_report, accuracy_score
+from sklearn.metrics import (
+    accuracy_score,
+    classification_report,
+    f1_score,
+)
 
 
 # Project paths
 AI_DIR = Path(__file__).resolve().parent
 DATASET_PATH = AI_DIR / "datasets" / "complaints.csv"
 MODEL_DIR = AI_DIR / "models"
-MODEL_PATH = MODEL_DIR / "complaint_classifier.joblib"
+MODEL_PATH = MODEL_DIR / "complaint_classifier_v2.joblib"
 
 
 def train_model():
@@ -43,10 +48,10 @@ def train_model():
     model = Pipeline([
         (
             "tfidf",
-            TfidfVectorizer(
+            
+             TfidfVectorizer(
                 lowercase=True,
-                ngram_range=(1, 2),
-                stop_words="english"
+                ngram_range=(1, 2)
             )
         ),
         (
@@ -64,13 +69,32 @@ def train_model():
 
     # 5. Evaluate model
     predictions = model.predict(X_test)
+    # Evaluate performance by writing script
+    hindi_mask = X_test.str.contains(r'[\u0900-\u097F]', na=False)
+
+    print("\nLanguage-wise Evaluation")
+    print("------------------------")
+
+    for label, mask in [
+        ("Devanagari Hindi", hindi_mask),
+        ("English / Roman Hinglish", ~hindi_mask)
+    ]:
+        if mask.sum() > 0:
+            score = accuracy_score(y_test[mask], predictions[mask])
+            print(f"{label}: {score:.2%} ({mask.sum()} samples)")
+        else:
+            print(f"{label}: No test samples")
 
     accuracy = accuracy_score(y_test, predictions)
-
+    weighted_f1 = f1_score(
+        y_test,
+        predictions,
+        average="weighted"
+    )
     print("\nModel Evaluation")
     print("----------------")
     print(f"Accuracy: {accuracy:.2%}")
-
+    print(f"Weighted F1-Score: {weighted_f1:.2%}")
     print("\nClassification Report:")
     print(classification_report(y_test, predictions, zero_division=0))
 

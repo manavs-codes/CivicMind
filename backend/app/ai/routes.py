@@ -10,7 +10,7 @@ router = APIRouter(
     prefix="/ai",
     tags=["AI Complaint Prediction"]
 )
-
+CONFIDENCE_THRESHOLD = 0.50
 
 class ComplaintPredictionRequest(BaseModel):
     text: str = Field(..., min_length=10, max_length=2000)
@@ -25,6 +25,11 @@ def predict_complaint_category(
 ):
     try:
         result = predict_category(request.text)
+
+        result["requires_confirmation"] = (
+            result["confidence"] < CONFIDENCE_THRESHOLD
+        )
+
         return result
 
     except FileNotFoundError:

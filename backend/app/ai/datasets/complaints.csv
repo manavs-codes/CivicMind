@@ -1,49 +1,421 @@
 text,category
-"There is a large pothole on the main road",Pothole / Road Damage
-"The road surface is damaged and full of cracks",Pothole / Road Damage
-"Several potholes are causing traffic problems",Pothole / Road Damage
-"The street has broken asphalt and uneven surfaces",Pothole / Road Damage
-"A deep hole has appeared on the road",Pothole / Road Damage
-"Road damage is making it difficult for vehicles to pass",Pothole / Road Damage
-"The road is completely broken near the market",Pothole / Road Damage
-"There are cracks and holes on the residential street",Pothole / Road Damage
-"Garbage has not been collected for several days",Garbage / Waste Management
-"The dustbin is overflowing with waste",Garbage / Waste Management
-"People are dumping garbage on the roadside",Garbage / Waste Management
-"The public area is filled with plastic waste",Garbage / Waste Management
-"Garbage is scattered across the street",Garbage / Waste Management
-"The municipal waste collection service is not working",Garbage / Waste Management
-"Bad smell is coming from the garbage dump",Garbage / Waste Management
-"Waste is piling up near our apartment",Garbage / Waste Management
-"The streetlight is not working at night",Streetlight
-"The road is completely dark because the lights are broken",Streetlight
-"A street lamp has stopped functioning",Streetlight
-"Several lights in our area are not turning on",Streetlight
-"The streetlight pole is damaged",Streetlight
-"There is no proper lighting on the main road",Streetlight
-"The public park lights are not working",Streetlight
-"The street lamps keep flickering",Streetlight
-"Water is leaking continuously from a pipeline",Water Leakage
-"A water pipe has burst near my house",Water Leakage
-"Clean drinking water is being wasted due to leakage",Water Leakage
-"There is a major leak in the municipal water supply",Water Leakage
-"Water is flowing out of a broken pipe",Water Leakage
-"The overhead water tank pipe is leaking",Water Leakage
-"Water is leaking from the underground pipeline",Water Leakage
-"A damaged water connection is causing water loss",Water Leakage
-"The drainage system is blocked",Drainage / Sewage
-"Sewage water is overflowing onto the road",Drainage / Sewage
-"The sewer line is clogged near our house",Drainage / Sewage
-"Dirty water is accumulating in the street drain",Drainage / Sewage
-"The manhole is overflowing with sewage",Drainage / Sewage
-"Rainwater is not draining due to blocked drains",Drainage / Sewage
-"The drainage pipes are releasing dirty water",Drainage / Sewage
-"There is a foul smell coming from the open drain",Drainage / Sewage
-"There is a stray dog in my neighbourhood",Other
-"The public park needs maintenance",Other
-"A public bench is broken",Other
-"There is an illegal construction in our area",Other
-"Noise pollution is disturbing residents",Other
-"A traffic signal is not functioning properly",Other
-"The public toilet is not being maintained",Other
-"There is an issue with the community hall",Other
+There is a large pothole on the main road,Pothole / Road Damage
+The road surface is damaged and full of cracks,Pothole / Road Damage
+Several potholes are causing traffic problems,Pothole / Road Damage
+The street has broken asphalt and uneven surfaces,Pothole / Road Damage
+A deep hole has appeared on the road,Pothole / Road Damage
+Road damage is making it difficult for vehicles to pass,Pothole / Road Damage
+The road is completely broken near the market,Pothole / Road Damage
+There are cracks and holes on the residential street,Pothole / Road Damage
+Garbage has not been collected for several days,Garbage / Waste Management
+The dustbin is overflowing with waste,Garbage / Waste Management
+People are dumping garbage on the roadside,Garbage / Waste Management
+The public area is filled with plastic waste,Garbage / Waste Management
+Garbage is scattered across the street,Garbage / Waste Management
+The municipal waste collection service is not working,Garbage / Waste Management
+Bad smell is coming from the garbage dump,Garbage / Waste Management
+Waste is piling up near our apartment,Garbage / Waste Management
+The streetlight is not working at night,Streetlight
+The road is completely dark because the lights are broken,Streetlight
+A street lamp has stopped functioning,Streetlight
+Several lights in our area are not turning on,Streetlight
+The streetlight pole is damaged,Streetlight
+There is no proper lighting on the main road,Streetlight
+The public park lights are not working,Streetlight
+The street lamps keep flickering,Streetlight
+Water is leaking continuously from a pipeline,Water Leakage
+A water pipe has burst near my house,Water Leakage
+Clean drinking water is being wasted due to leakage,Water Leakage
+There is a major leak in the municipal water supply,Water Leakage
+Water is flowing out of a broken pipe,Water Leakage
+The overhead water tank pipe is leaking,Water Leakage
+Water is leaking from the underground pipeline,Water Leakage
+A damaged water connection is causing water loss,Water Leakage
+The drainage system is blocked,Drainage / Sewage
+Sewage water is overflowing onto the road,Drainage / Sewage
+The sewer line is clogged near our house,Drainage / Sewage
+Dirty water is accumulating in the street drain,Drainage / Sewage
+The manhole is overflowing with sewage,Drainage / Sewage
+Rainwater is not draining due to blocked drains,Drainage / Sewage
+The drainage pipes are releasing dirty water,Drainage / Sewage
+There is a foul smell coming from the open drain,Drainage / Sewage
+There is a stray dog in my neighbourhood,Other
+The public park needs maintenance,Other
+A public bench is broken,Other
+There is an illegal construction in our area,Other
+Noise pollution is disturbing residents,Other
+A traffic signal is not functioning properly,Other
+The public toilet is not being maintained,Other
+There is an issue with the community hall,Other
+There is a deep pothole near the school entrance,Pothole / Road Damage
+The road surface has broken and vehicles are struggling to pass,Pothole / Road Damage
+A large crater has formed in the middle of the street,Pothole / Road Damage
+The road is full of cracks and damaged patches,Pothole / Road Damage
+School ke bahar sadak par bahut bada gaddha hai,Pothole / Road Damage
+Road pe jagah jagah gaddhe ho gaye hain,Pothole / Road Damage
+Is gali ki sadak toot chuki hai aur chalna mushkil hai,Pothole / Road Damage
+Bike chalate waqt sadak ke gaddhon se accident ka khatra hai,Pothole / Road Damage
+सड़क पर बहुत बड़ा गड्ढा हो गया है,Pothole / Road Damage
+हमारी गली की सड़क पूरी तरह टूट चुकी है,Pothole / Road Damage
+The garbage bins have been overflowing for days,Garbage / Waste Management
+Household waste is scattered across the footpath,Garbage / Waste Management
+The municipal garbage truck has not visited our area,Garbage / Waste Management
+People are dumping rubbish near the public park,Garbage / Waste Management
+Hamare area mein kachra kai dino se nahi utha hai,Garbage / Waste Management
+Garbage bin full hai aur kachra road par fail raha hai,Garbage / Waste Management
+Safai karamchari is gali mein kachra collect nahi kar rahe,Garbage / Waste Management
+Park ke paas log roz kachra phenk rahe hain,Garbage / Waste Management
+हमारे इलाके में कई दिनों से कूड़ा नहीं उठाया गया है,Garbage / Waste Management
+सड़क के किनारे कचरे का ढेर लगा हुआ है,Garbage / Waste Management
+The streetlight outside our apartment has stopped working,Streetlight
+The road becomes completely dark after sunset,Streetlight
+Several street lamps are flickering throughout the night,Streetlight
+The streetlight pole near the market is not illuminated,Streetlight
+Hamari gali ki streetlight kaam nahi kar rahi hai,Streetlight
+Raat ko road par bilkul andhera rehta hai,Streetlight
+Market ke paas wali light baar baar band ho jaati hai,Streetlight
+Streetlight kharab hone ki wajah se logon ko dikkat ho rahi hai,Streetlight
+हमारी गली की स्ट्रीट लाइट खराब हो गई है,Streetlight
+रात में सड़क पर बिल्कुल रोशनी नहीं रहती,Streetlight
+A water pipeline is leaking near the main road,Water Leakage
+Clean drinking water is continuously flowing from a broken pipe,Water Leakage
+There is a major water leak outside the residential building,Water Leakage
+Water is leaking from the public tap even when it is closed,Water Leakage
+Hamare ghar ke paas pipeline se paani leak ho raha hai,Water Leakage
+Road par pipe toot gaya hai aur paani beh raha hai,Water Leakage
+Public tap band hone ke baad bhi paani gir raha hai,Water Leakage
+Is leakage ki wajah se roz bahut saara paani waste ho raha hai,Water Leakage
+हमारे मोहल्ले में पानी की पाइपलाइन से रिसाव हो रहा है,Water Leakage
+सड़क पर टूटी हुई पाइप से लगातार पानी बह रहा है,Water Leakage
+Rainwater is not draining because the roadside drain is blocked,Drainage / Sewage
+Dirty sewage water is overflowing from the manhole,Drainage / Sewage
+The drainage channel is clogged with mud and waste,Drainage / Sewage
+Foul smelling water is collecting in the street drain,Drainage / Sewage
+Hamari gali ki naali poori tarah block ho gayi hai,Drainage / Sewage
+Naali ka ganda paani road par bhar raha hai,Drainage / Sewage
+Manhole se sewage bahar aa raha hai,Drainage / Sewage
+Barish ka paani naali mein nahi ja raha hai,Drainage / Sewage
+हमारी गली की नाली जाम हो गई है,Drainage / Sewage
+मैनहोल से गंदा पानी बाहर निकल रहा है,Drainage / Sewage
+A stray dog has been injured and needs municipal assistance,Other
+The traffic signal at the intersection is not working,Other
+Someone has illegally occupied the public footpath,Other
+A fallen tree is blocking the pedestrian walkway,Other
+Park ki bench toot gayi hai aur log baith nahi pa rahe,Other
+Public toilet mein paani aur safai ki suvidha nahi hai,Other
+Road ke paas khula hua manhole bina cover ke pada hai,Other
+Colony ke park mein bachchon ka jhoola toot gaya hai,Other
+सड़क के किनारे पेड़ गिर गया है और रास्ता बंद है,Other
+चौराहे की ट्रैफिक लाइट काम नहीं कर रही है,Other
+Deep potholes are damaging vehicles on the residential road,Pothole / Road Damage
+The road near the bus stop has developed several cracks,Pothole / Road Damage
+An uneven road surface is causing difficulty for pedestrians,Pothole / Road Damage
+The main street needs urgent repair due to damaged asphalt,Pothole / Road Damage
+Colony ki main road par bade bade gaddhe ban gaye hain,Pothole / Road Damage
+Is road par gaadi chalana bahut mushkil ho gaya hai,Pothole / Road Damage
+Sadak ki marammat bahut zaroori hai,Pothole / Road Damage
+Barish ke baad road ki halat aur kharab ho gayi hai,Pothole / Road Damage
+मुख्य सड़क पर कई गहरे गड्ढे बन गए हैं,Pothole / Road Damage
+बारिश के बाद सड़क पूरी तरह खराब हो गई है,Pothole / Road Damage
+The garbage collection point has not been cleaned recently,Garbage / Waste Management
+Plastic waste is blocking the footpath outside the market,Garbage / Waste Management
+Household garbage is piling up beside the community centre,Garbage / Waste Management
+Uncollected waste is creating an unpleasant smell in our locality,Garbage / Waste Management
+Market ke bahar kachra jama hota ja raha hai,Garbage / Waste Management
+Safai na hone ki wajah se area mein badbu aa rahi hai,Garbage / Waste Management
+Garbage vehicle hamari colony mein nahi aa rahi,Garbage / Waste Management
+Footpath par plastic aur kachra pada hua hai,Garbage / Waste Management
+बाजार के बाहर कूड़े का ढेर जमा हो रहा है,Garbage / Waste Management
+हमारी कॉलोनी में सफाई नहीं हो रही है,Garbage / Waste Management
+The lamp post near the hospital has no working bulb,Streetlight
+Multiple streetlights are out of service on this road,Streetlight
+The pedestrian crossing is poorly lit at night,Streetlight
+A damaged streetlight is leaving the lane unsafe after dark,Streetlight
+Hamare block ki kai streetlights band padi hain,Streetlight
+Hospital ke paas wali light kharab hai,Streetlight
+Raat ko pedestrian crossing par roshni nahi hoti,Streetlight
+Streetlight ka bulb fuse ho gaya hai,Streetlight
+अस्पताल के पास लगी स्ट्रीट लाइट बंद है,Streetlight
+रात में इस सड़क पर रोशनी की व्यवस्था नहीं है,Streetlight
+A damaged water connection is leaking into the street,Water Leakage
+Water is continuously dripping from the overhead tank pipe,Water Leakage
+A public water supply pipe has developed a crack,Water Leakage
+Leaking water is flooding the entrance of our building,Water Leakage
+Colony ke entrance par paani ki pipeline leak ho rahi hai,Water Leakage
+Tank ki pipe se lagatar paani tapak raha hai,Water Leakage
+Pipeline mein crack aa gaya hai aur paani beh raha hai,Water Leakage
+Building ke bahar paani jama ho raha hai leakage ki wajah se,Water Leakage
+पानी की पाइप में दरार आ गई है और रिसाव हो रहा है,Water Leakage
+हमारी इमारत के बाहर लगातार पानी जमा हो रहा है,Water Leakage
+The roadside drain is overflowing after light rainfall,Drainage / Sewage
+Sewage water is entering nearby residential properties,Drainage / Sewage
+A blocked sewer line is causing water to collect on the road,Drainage / Sewage
+The drain cover is clogged and preventing water flow,Drainage / Sewage
+Naali ka paani ghar ke gate tak aa gaya hai,Drainage / Sewage
+Sewer line block hone ki wajah se paani bhar raha hai,Drainage / Sewage
+Naali mein kachra phasne se paani nahi nikal raha,Drainage / Sewage
+Gali mein ganda paani jama ho gaya hai,Drainage / Sewage
+नाली का पानी घरों के बाहर तक फैल रहा है,Drainage / Sewage
+सीवर लाइन जाम होने से सड़क पर पानी भर गया है,Drainage / Sewage
+A public bench in the park has been badly damaged,Other
+The pedestrian crossing sign is missing near the school,Other
+A damaged public dustbin lid is lying on the footpath,Other
+The community park gate is broken and cannot be closed,Other
+Park ka gate toot gaya hai aur band nahi hota,Other
+School ke paas pedestrian signboard gayab hai,Other
+Public bench ki condition bahut kharab hai,Other
+Community park mein bachchon ke liye jhoola nahi hai,Other
+पार्क का दरवाजा टूट गया है,Other
+स्कूल के पास सड़क का संकेत बोर्ड गायब है,Other
+A deep pothole has appeared near the railway crossing,Pothole / Road Damage
+The road outside the clinic is badly damaged,Pothole / Road Damage
+Several sections of the main road have broken apart,Pothole / Road Damage
+A sunken patch on the road is creating a hazard for cyclists,Pothole / Road Damage
+The road surface near the bus depot is uneven and cracked,Pothole / Road Damage
+A damaged road section is causing traffic to slow down,Pothole / Road Damage
+Loose stones and broken asphalt are scattered across the road,Pothole / Road Damage
+The street near the post office needs urgent resurfacing,Pothole / Road Damage
+Railway crossing ke paas sadak mein gehra gaddha hai,Pothole / Road Damage
+Clinic ke bahar wali road buri tarah toot gayi hai,Pothole / Road Damage
+Main road par kai jagah sadak dhans gayi hai,Pothole / Road Damage
+Cycle chalane walon ko tooti sadak se dikkat ho rahi hai,Pothole / Road Damage
+Bus depot ke paas road uneven aur cracked hai,Pothole / Road Damage
+Sadak par pathar aur toota hua asphalt faila pada hai,Pothole / Road Damage
+Post office wali gali ki road repair karwani hai,Pothole / Road Damage
+Traffic signal ke paas sadak mein bada gaddha hai,Pothole / Road Damage
+रेलवे फाटक के पास सड़क में गहरा गड्ढा बन गया है,Pothole / Road Damage
+अस्पताल के बाहर की सड़क बुरी तरह टूट गई है,Pothole / Road Damage
+मुख्य सड़क कई जगह से धंस गई है,Pothole / Road Damage
+सड़क पर टूटे पत्थर और डामर बिखरे पड़े हैं,Pothole / Road Damage
+बस अड्डे के पास सड़क की मरम्मत की जरूरत है,Pothole / Road Damage
+डाकघर वाली सड़क पर कई गड्ढे हो गए हैं,Pothole / Road Damage
+Garbage has been dumped beside the public playground,Garbage / Waste Management
+The waste collection point is attracting flies and stray animals,Garbage / Waste Management
+Household rubbish is scattered around the community bins,Garbage / Waste Management
+Municipal waste has not been collected from our street this week,Garbage / Waste Management
+Food waste is rotting near the residential entrance,Garbage / Waste Management
+The garbage container outside the market is overflowing,Garbage / Waste Management
+Construction waste has been dumped on the public footpath,Garbage / Waste Management
+An unattended pile of rubbish is blocking the sidewalk,Garbage / Waste Management
+Playground ke paas log kachra dump kar rahe hain,Garbage / Waste Management
+Community dustbin ke paas makkhiyan aur janwar jama ho rahe hain,Garbage / Waste Management
+Hamare ghar ke bahar kachra bikhra pada hai,Garbage / Waste Management
+Is hafte hamari street se garbage collect nahi hua,Garbage / Waste Management
+Residential gate ke paas geela kachra sad raha hai,Garbage / Waste Management
+Market ka kachre wala container overflow ho raha hai,Garbage / Waste Management
+Footpath par construction ka malba pada hua hai,Garbage / Waste Management
+Kachre ka dher footpath block kar raha hai,Garbage / Waste Management
+खेल के मैदान के पास कचरा फेंका जा रहा है,Garbage / Waste Management
+सामुदायिक कूड़ेदान के पास मक्खियां जमा हो रही हैं,Garbage / Waste Management
+हमारे घर के बाहर कूड़ा बिखरा पड़ा है,Garbage / Waste Management
+इस सप्ताह हमारी गली से कूड़ा नहीं उठाया गया,Garbage / Waste Management
+बाजार का कूड़ेदान पूरी तरह भर गया है,Garbage / Waste Management
+फुटपाथ पर निर्माण का मलबा पड़ा हुआ है,Garbage / Waste Management
+The streetlight near the railway station is not functioning,Streetlight
+Several lamps along the service road remain switched off,Streetlight
+The streetlight outside the pharmacy turns off repeatedly,Streetlight
+A broken lamp is leaving the residential lane dark,Streetlight
+The lights around the public parking area are not working,Streetlight
+The streetlamp near the bridge flickers throughout the evening,Streetlight
+An entire row of streetlights has stopped illuminating the road,Streetlight
+The lamp near the bus shelter needs repair,Streetlight
+Railway station ke paas streetlight band hai,Streetlight
+Service road ki kai lights kaam nahi kar rahi hain,Streetlight
+Medical store ke bahar wali light baar baar band hoti hai,Streetlight
+Colony ki gali mein raat ko andhera rehta hai,Streetlight
+Parking area ki lights kharab hain,Streetlight
+Bridge ke paas streetlight flicker kar rahi hai,Streetlight
+Bus shelter ke paas wali light repair karwani hai,Streetlight
+Poore road ki streetlights band padi hain,Streetlight
+रेलवे स्टेशन के पास की स्ट्रीट लाइट बंद है,Streetlight
+सर्विस रोड की कई लाइटें काम नहीं कर रही हैं,Streetlight
+दवा की दुकान के बाहर लगी लाइट बार-बार बंद होती है,Streetlight
+कॉलोनी की गली में रात को अंधेरा रहता है,Streetlight
+पार्किंग क्षेत्र की सभी लाइटें खराब हैं,Streetlight
+पुल के पास लगी स्ट्रीट लाइट ठीक से नहीं जल रही है,Streetlight
+A leaking valve is wasting water near the public garden,Water Leakage
+The underground water pipe has burst outside our block,Water Leakage
+Water is escaping from a damaged supply connection,Water Leakage
+A leaking joint is causing water to spread across the pavement,Water Leakage
+The municipal water line is leaking near the bus station,Water Leakage
+Clean water is being wasted because of a broken tap,Water Leakage
+A water meter connection is dripping continuously,Water Leakage
+The pipe supplying our building has developed a leak,Water Leakage
+Public garden ke paas valve se paani leak ho raha hai,Water Leakage
+Hamare block ke bahar underground pipe phat gayi hai,Water Leakage
+Supply connection se lagatar paani nikal raha hai,Water Leakage
+Pipe ke joint se paani footpath par fail raha hai,Water Leakage
+Bus stand ke paas municipal pipeline leak hai,Water Leakage
+Toote hue nal ki wajah se saaf paani waste ho raha hai,Water Leakage
+Water meter connection se boondein gir rahi hain,Water Leakage
+Building ko supply karne wali pipe mein leakage hai,Water Leakage
+सार्वजनिक बगीचे के पास वाल्व से पानी रिस रहा है,Water Leakage
+हमारे ब्लॉक के बाहर जमीन के नीचे की पाइप फट गई है,Water Leakage
+पानी की सप्लाई वाले जोड़ से रिसाव हो रहा है,Water Leakage
+बस स्टेशन के पास नगर निगम की पाइपलाइन लीक है,Water Leakage
+टूटी हुई टोंटी से साफ पानी बर्बाद हो रहा है,Water Leakage
+इमारत में पानी पहुंचाने वाली पाइप में रिसाव है,Water Leakage
+The sewer chamber is overflowing near the residential complex,Drainage / Sewage
+Blocked stormwater drains are causing waterlogging,Drainage / Sewage
+Dirty wastewater is flowing from an uncovered drain,Drainage / Sewage
+The drainage outlet is clogged with plastic and leaves,Drainage / Sewage
+Sewage is backing up into the roadside inspection chamber,Drainage / Sewage
+The drain beside the school is overflowing with dirty water,Drainage / Sewage
+Stagnant wastewater is creating a foul smell in the lane,Drainage / Sewage
+The storm drain is unable to carry rainwater away,Drainage / Sewage
+Residential complex ke paas sewer chamber overflow ho raha hai,Drainage / Sewage
+Barish ka paani block naaliyon ki wajah se bhar raha hai,Drainage / Sewage
+Khuli naali se ganda paani road par beh raha hai,Drainage / Sewage
+Drainage outlet mein plastic aur patte phas gaye hain,Drainage / Sewage
+Inspection chamber se sewage wapas bahar aa raha hai,Drainage / Sewage
+School ke paas wali naali se ganda paani overflow ho raha hai,Drainage / Sewage
+Gali mein jama gande paani se bahut badbu aa rahi hai,Drainage / Sewage
+Storm drain barish ka paani nikal nahi pa raha hai,Drainage / Sewage
+आवासीय परिसर के पास सीवर चैंबर भरकर बह रहा है,Drainage / Sewage
+जाम नालियों के कारण बारिश का पानी जमा हो रहा है,Drainage / Sewage
+खुली नाली से गंदा पानी सड़क पर बह रहा है,Drainage / Sewage
+नाली के निकास में प्लास्टिक और पत्ते फंसे हुए हैं,Drainage / Sewage
+स्कूल के पास की नाली से गंदा पानी बाहर आ रहा है,Drainage / Sewage
+गली में जमा गंदे पानी से बदबू फैल रही है,Drainage / Sewage
+The public playground has a damaged boundary fence,Other
+A fallen electric pole is blocking the pedestrian path,Other
+The public bus stop has a broken seating area,Other
+A damaged road sign is difficult for drivers to read,Other
+The community hall door has been damaged,Other
+An open manhole cover is missing near the footpath,Other
+The public park drinking water fountain is not working,Other
+A broken railing near the footbridge needs repair,Other
+Playground ki boundary wall toot gayi hai,Other
+Electric pole girne se pedestrian path block ho gaya hai,Other
+Bus stop ki seating toot chuki hai,Other
+Road sign damage hone se padhna mushkil hai,Other
+Community hall ka darwaza kharab ho gaya hai,Other
+Footpath ke paas manhole ka cover missing hai,Other
+Park ka drinking water fountain kaam nahi kar raha,Other
+Footbridge ke paas railing toot gayi hai,Other
+खेल के मैदान की चारदीवारी टूट गई है,Other
+बिजली का खंभा गिरने से पैदल रास्ता बंद हो गया है,Other
+बस स्टॉप की बैठने वाली जगह टूट गई है,Other
+सड़क का संकेत बोर्ड खराब हो गया है,Other
+सामुदायिक भवन का दरवाजा टूट गया है,Other
+पार्क में पीने के पानी का फव्वारा काम नहीं कर रहा है,Other
+मुख्य सड़क पर जगह-जगह गहरे गड्ढे बन गए हैं।,Pothole / Road Damage
+बारिश के बाद हमारी कॉलोनी की सड़क धंस गई है।,Pothole / Road Damage
+बस स्टैंड के पास सड़क की ऊपरी परत उखड़ चुकी है।,Pothole / Road Damage
+इस रास्ते से गुजरते समय दोपहिया वाहन गड्ढों में फिसल रहे हैं।,Pothole / Road Damage
+स्कूल के सामने सड़क में बड़ा गड्ढा होने से बच्चों को परेशानी होती है।,Pothole / Road Damage
+कई सप्ताह से टूटी सड़क की मरम्मत नहीं हुई है।,Pothole / Road Damage
+हमारे वार्ड की सड़क पर जगह-जगह दरारें पड़ गई हैं।,Pothole / Road Damage
+नहर वाली सड़क का एक हिस्सा टूटकर नीचे धंस गया है।,Pothole / Road Damage
+बाजार जाने वाले रास्ते पर गड्ढों में पानी भर जाता है।,Pothole / Road Damage
+भारी वाहनों के कारण सड़क की सतह खराब हो गई है।,Pothole / Road Damage
+अस्पताल के बाहर सड़क पर गड्ढे होने से एंबुलेंस को दिक्कत होती है।,Pothole / Road Damage
+फुटपाथ के पास सड़क का किनारा टूट गया है।,Pothole / Road Damage
+हमारी सोसायटी के प्रवेश द्वार की सड़क उखड़ रही है।,Pothole / Road Damage
+सड़क पर बने गड्ढे के कारण रोज जाम लग रहा है।,Pothole / Road Damage
+गली में सीवर का काम होने के बाद सड़क ठीक से नहीं बनाई गई।,Pothole / Road Damage
+ओवरब्रिज से उतरते ही सड़क पर लंबी दरार दिखाई देती है।,Pothole / Road Damage
+कच्ची सड़क पर कीचड़ और टूटे हिस्सों के कारण चलना मुश्किल है।,Pothole / Road Damage
+नगर निगम की सड़क कई महीनों से मरम्मत की प्रतीक्षा कर रही है।,Pothole / Road Damage
+चौराहे के पास सड़क का बड़ा हिस्सा टूट चुका है।,Pothole / Road Damage
+रात में गड्ढे दिखाई नहीं देते और वाहन चालकों को खतरा रहता है।,Pothole / Road Damage
+कूड़ेदान भर जाने के बाद भी कचरा कई दिनों से नहीं उठाया गया।,Garbage / Waste Management
+हमारी गली के मोड़ पर लोग खुले में कूड़ा फेंक रहे हैं।,Garbage / Waste Management
+बाजार में दुकानों के सामने कचरे का ढेर जमा हो गया है।,Garbage / Waste Management
+कूड़ा गाड़ी पिछले चार दिनों से हमारी कॉलोनी में नहीं आई है।,Garbage / Waste Management
+पार्क के कोने में प्लास्टिक और खाने का कचरा फैला हुआ है।,Garbage / Waste Management
+सार्वजनिक कूड़ेदान टूट गया है और सारा कचरा सड़क पर बिखरा है।,Garbage / Waste Management
+नाले के पास लोग घरेलू कचरा डाल रहे हैं।,Garbage / Waste Management
+बस अड्डे के आसपास सफाई नहीं होने से गंदगी फैल रही है।,Garbage / Waste Management
+कचरा जमा होने से हमारे घर के बाहर बहुत बदबू आती है।,Garbage / Waste Management
+निर्धारित समय पर सफाई कर्मचारी कचरा लेने नहीं पहुंचते।,Garbage / Waste Management
+खाली प्लॉट में लगातार कूड़ा फेंका जा रहा है।,Garbage / Waste Management
+सब्जी मंडी के पीछे सड़ा हुआ कचरा जमा पड़ा है।,Garbage / Waste Management
+सड़क किनारे रखे कूड़ेदान से कचरा बाहर गिर रहा है।,Garbage / Waste Management
+कॉलोनी में घर-घर कचरा संग्रहण की सेवा बंद है।,Garbage / Waste Management
+सफाई के बाद कचरे की थैलियां सड़क पर ही छोड़ दी जाती हैं।,Garbage / Waste Management
+सार्वजनिक मैदान में निर्माण का मलबा और घरेलू कचरा पड़ा है।,Garbage / Waste Management
+कूड़ा उठाने वाली गाड़ी नियमित रूप से नहीं आती है।,Garbage / Waste Management
+मंदिर के बाहर फूलों और पूजा सामग्री का कचरा जमा है।,Garbage / Waste Management
+निवासी कचरा अलग-अलग नहीं कर रहे और ढेर बढ़ता जा रहा है।,Garbage / Waste Management
+मुख्य बाजार की सफाई कई दिनों से नहीं की गई है।,Garbage / Waste Management
+हमारी सड़क के सभी बिजली के खंभों की लाइट बंद हैं।,Streetlight
+पार्क के अंदर लगी स्ट्रीट लाइट शाम होते ही बुझ जाती है।,Streetlight
+गली के आखिरी खंभे पर लगी लाइट टूट गई है।,Streetlight
+रात में अंधेरा रहने के कारण इस रास्ते पर चलना सुरक्षित नहीं है।,Streetlight
+फुटपाथ के पास लगी स्ट्रीट लाइट कई दिनों से काम नहीं कर रही।,Streetlight
+बिजली का खंभा ठीक है लेकिन उस पर लगी लाइट नहीं जलती।,Streetlight
+मुख्य चौराहे की हाई मास्ट लाइट बंद पड़ी है।,Streetlight
+हमारे इलाके में रात के समय पर्याप्त रोशनी नहीं रहती।,Streetlight
+स्ट्रीट लाइट दिन में भी जलती रहती है और रात में बंद हो जाती है।,Streetlight
+स्कूल के बाहर लगी सड़क की लाइट खराब हो गई है।,Streetlight
+नई कॉलोनी की सड़क पर अभी तक स्ट्रीट लाइट नहीं लगाई गई।,Streetlight
+खंभे पर लगी रोशनी बार-बार झपकती है और फिर बंद हो जाती है।,Streetlight
+अंडरपास के अंदर की लाइटें बंद होने से रास्ता अंधेरा है।,Streetlight
+बस स्टॉप के पास लगी स्ट्रीट लाइट का कवर टूट गया है।,Streetlight
+पैदल चलने वाले रास्ते पर कई रातों से लाइट नहीं जल रही।,Streetlight
+हमारी गली में नया बिजली का खंभा लगा है लेकिन लैंप नहीं लगा।,Streetlight
+सड़क की लाइट का स्विच खराब होने से रोशनी नहीं हो रही।,Streetlight
+फ्लाईओवर के नीचे की स्ट्रीट लाइटें बंद पड़ी हैं।,Streetlight
+रिहायशी इलाके में दो खंभों की लाइट लगातार खराब है।,Streetlight
+नगर निगम की स्ट्रीट लाइट की मरम्मत के लिए शिकायत दर्ज करनी है।,Streetlight
+सड़क के नीचे से साफ पानी लगातार बाहर निकल रहा है।,Water Leakage
+घर के सामने पानी की मुख्य लाइन में दरार आ गई है।,Water Leakage
+पानी की टंकी से बूंद-बूंद पानी रिसकर नीचे गिर रहा है।,Water Leakage
+गली में पाइप का जोड़ खुल गया है और पानी बह रहा है।,Water Leakage
+नगर निगम की पाइपलाइन से रोज हजारों लीटर पानी बर्बाद हो रहा है।,Water Leakage
+सड़क पर लगे वाल्व के पास से पानी का रिसाव हो रहा है।,Water Leakage
+हमारे मकान के बाहर पानी की सप्लाई वाली पाइप टूट गई है।,Water Leakage
+मुख्य जल पाइप में लीकेज के कारण सड़क पर पानी जमा है।,Water Leakage
+पानी की लाइन से लगातार रिसाव होने के कारण दबाव कम हो गया है।,Water Leakage
+पार्क के पास लगे सार्वजनिक नल को बंद करने पर भी पानी टपकता है।,Water Leakage
+गलत तरीके से जुड़ी पाइपलाइन से साफ पानी सड़क पर बह रहा है।,Water Leakage
+पानी की सप्लाई शुरू होते ही भूमिगत पाइप से रिसाव तेज हो जाता है।,Water Leakage
+हमारी बिल्डिंग के मीटर के पास पानी की पाइप लीक कर रही है।,Water Leakage
+सड़क की खुदाई के बाद पानी की लाइन क्षतिग्रस्त हो गई है।,Water Leakage
+पानी के कनेक्शन का नल खराब है और लगातार पानी गिरता रहता है।,Water Leakage
+कॉलोनी के प्रवेश द्वार पर पाइप से पानी का फव्वारा निकल रहा है।,Water Leakage
+ओवरहेड टंकी की सप्लाई पाइप से पानी टपक रहा है।,Water Leakage
+जल विभाग की लाइन में रिसाव की वजह से सड़क गीली रहती है।,Water Leakage
+पाइपलाइन का लीकेज ठीक नहीं होने से पानी की सप्लाई बाधित है।,Water Leakage
+सार्वजनिक नल के नीचे टूटी पाइप से लगातार पानी बह रहा है।,Water Leakage
+बारिश का पानी नाली में नहीं जा रहा क्योंकि नाली बंद है।,Drainage / Sewage
+हमारी गली में सीवर का गंदा पानी सड़क पर फैल गया है।,Drainage / Sewage
+नाले से तेज बदबू आ रही है और पानी का बहाव रुक गया है।,Drainage / Sewage
+मैनहोल का ढक्कन टूट गया है और खुला गड्ढा बना हुआ है।,Drainage / Sewage
+घर के सामने की नाली कचरे से पूरी तरह भर गई है।,Drainage / Sewage
+सीवर लाइन जाम होने से शौचालय का पानी वापस आ रहा है।,Drainage / Sewage
+बारिश में नाली का पानी घरों के अंदर घुस जाता है।,Drainage / Sewage
+सड़क के किनारे बने नाले की सफाई लंबे समय से नहीं हुई।,Drainage / Sewage
+सीवर का पानी खाली प्लॉट में जमा होकर मच्छर पैदा कर रहा है।,Drainage / Sewage
+नाली का ढलान गलत होने से पानी आगे नहीं बढ़ता।,Drainage / Sewage
+कई घरों के सामने गंदा पानी जमा है क्योंकि सीवर ओवरफ्लो हो रहा है।,Drainage / Sewage
+बरसाती नाला मिट्टी और कचरे से भर गया है।,Drainage / Sewage
+मैनहोल से गंदगी और बदबूदार पानी बाहर निकल रहा है।,Drainage / Sewage
+कॉलोनी की मुख्य नाली टूटने से गंदा पानी सड़क पर बह रहा है।,Drainage / Sewage
+सीवर की पाइपलाइन में रुकावट के कारण पानी वापस जमा हो रहा है।,Drainage / Sewage
+नाली का पानी कई दिनों से जमा है और सफाई नहीं हुई।,Drainage / Sewage
+बारिश के बाद सड़क पर जलभराव हो गया क्योंकि ड्रेनेज काम नहीं कर रहा।,Drainage / Sewage
+खुले नाले के पास से गुजरना मुश्किल है क्योंकि गंदा पानी भरा है।,Drainage / Sewage
+सीवर चैंबर से लगातार गंदा पानी बाहर आ रहा है।,Drainage / Sewage
+पानी निकासी की नाली बंद होने से पूरी गली में जलभराव है।,Drainage / Sewage
+पार्क में बच्चों के झूले टूटे हुए हैं और मरम्मत की जरूरत है।,Other
+चौराहे की ट्रैफिक सिग्नल लाइट काम नहीं कर रही है।,Other
+सार्वजनिक पार्क की बाउंड्री दीवार का हिस्सा गिर गया है।,Other
+बस स्टॉप का शेड टूट गया है और यात्रियों को धूप में खड़ा होना पड़ता है।,Other
+फुटपाथ पर अतिक्रमण होने से पैदल चलने वालों को सड़क पर चलना पड़ता है।,Other
+सार्वजनिक शौचालय का दरवाजा टूटा है और उपयोग करना मुश्किल है।,Other
+पार्क की बेंचें क्षतिग्रस्त हैं और बैठने की जगह नहीं है।,Other
+सड़क किनारे लगा दिशा बताने वाला बोर्ड गिर गया है।,Other
+आवारा कुत्तों के झुंड से स्कूल जाने वाले बच्चों को परेशानी है।,Other
+सार्वजनिक स्थान पर लगा कूड़ेदान नहीं बल्कि बेंच टूटी हुई है।,Other
+बाजार के पास पैदल पार पथ के निशान मिट गए हैं।,Other
+खेल के मैदान की जाली टूट गई है और गेंद सड़क पर चली जाती है।,Other
+नगर निगम के पार्क में पानी पीने का नल काम नहीं कर रहा है।,Other
+सार्वजनिक भवन के प्रवेश द्वार की सीढ़ियां क्षतिग्रस्त हैं।,Other
+चौराहे पर लगा सड़क का नाम बताने वाला बोर्ड गायब है।,Other
+फुटपाथ पर निर्माण सामग्री रखी होने से रास्ता बंद है।,Other
+सामुदायिक केंद्र के आसपास आवारा पशु घूमते रहते हैं।,Other
+पार्क का मुख्य गेट टूट गया है और ठीक से बंद नहीं होता।,Other
+सड़क पार करने के लिए बनाया गया पैदल पुल क्षतिग्रस्त है।,Other
+सार्वजनिक स्थान पर लगी सूचना पट्टिका टूटकर गिर गई है।,Other

@@ -53,8 +53,36 @@ def test_ai_prediction_success(client, monkeypatch):
     assert response.status_code == 200
     assert response.json()["predicted_category"] == "Pothole / Road Damage"
     assert response.json()["confidence"] == 0.85
+    assert response.json()["requires_confirmation"] is False
 
+def test_ai_prediction_requires_confirmation(client, monkeypatch):
+    """Low-confidence predictions require citizen confirmation."""
 
+    def mock_predict_category(text):
+        return {
+            "predicted_category": "Pothole / Road Damage",
+            "confidence": 0.21
+        }
+
+    monkeypatch.setattr(
+        "app.ai.routes.predict_category",
+        mock_predict_category
+    )
+
+    token = get_authenticated_token(client)
+
+    response = client.post(
+        "/ai/predict-category",
+        headers={"Authorization": f"Bearer {token}"},
+        json={
+            "text": "Nali jam hone ki wajah se sadak par pani bhar gaya hai."
+        }
+    )
+
+    assert response.status_code == 200
+    assert response.json()["confidence"] == 0.21
+    assert response.json()["requires_confirmation"] is True
+    
 def test_ai_prediction_requires_authentication(client):
     """Unauthenticated users cannot access AI prediction."""
 

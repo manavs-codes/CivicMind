@@ -6,7 +6,7 @@ import joblib
 
 
 AI_DIR = Path(__file__).resolve().parent
-MODEL_PATH = AI_DIR / "models" / "complaint_classifier.joblib"
+MODEL_PATH = AI_DIR / "models" / "complaint_classifier_v2.joblib"
 
 
 @lru_cache(maxsize=1)
